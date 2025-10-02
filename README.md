@@ -9,7 +9,7 @@ When activating the virtual environment you may face permission issues, run the 
 
 Activate the virtual environment
 <br>
-`.\env\Scripts\actiate`
+`.\env\Scripts\activate`
 <br><br>
 ### Installing the necessary dependencies for the app to run
 Installing necessary modules required to run this project onto the virtual environment
