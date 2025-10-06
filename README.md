@@ -22,7 +22,7 @@ Installing necessary modules required to run this project onto the virtual envir
 <br>
 Execute the following command to store the authentication credentials locally
 <code>
-ngrock authtoken *insert your auth token here*
+ngrok authtoken *insert your auth token here*
 </code>
 <br>
 
